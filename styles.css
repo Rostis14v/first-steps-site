@@ -401,7 +401,8 @@ a.contact:hover{transform:translateY(-6px)}
 .teacher img{width:150px;height:150px;border-radius:50%;box-shadow:0 8px 20px rgba(216,70,122,.2);margin:0 auto 14px;display:block}
 .teacher h3{color:var(--rose);font-size:24px;font-weight:900;margin:0 0 6px}
 .teacher p{margin:0;color:var(--grey);font-size:15px}
-@media(max-width:900px){.teachers{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.teachers{grid-template-columns:repeat(2,1fr)}
+  .teacher:last-child{grid-column:1/-1;max-width:calc(50% - 12px);margin-inline:auto}}
 @media(max-width:480px){.teachers{gap:14px}.teacher img{width:110px;height:110px}.teacher h3{font-size:20px}}
 /* snow */
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:55}
