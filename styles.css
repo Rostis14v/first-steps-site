@@ -223,7 +223,8 @@ details p{padding:0 28px 24px;color:var(--grey)}
   .nav a:not(.btn){padding:16px 4px;font-size:19px;border-bottom:1px solid #f3e1e7}
   .nav .btn{margin-top:16px}
   .hero__in{grid-template-columns:1fr}
-  .hero__art{max-width:460px;order:-1;margin-bottom:-10px}
+  .hero__art{max-width:460px;order:-1;margin-bottom:10px;aspect-ratio:auto}
+  .hero__cat{position:static;width:80%;display:block;margin:0 auto}
   .hero__cta .btn{min-width:100%}
   .grid3{grid-template-columns:1fr}
   .offer{grid-template-columns:1fr;gap:10px}
